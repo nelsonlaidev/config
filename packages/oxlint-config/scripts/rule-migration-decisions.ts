@@ -39,6 +39,9 @@ export const ruleMigrationDecisions = {
     status: 'deprecated',
     note: 'Replaced by jsx-a11y/label-has-associated-control',
   },
+  'nextjs/nelsonlaidev/nextjs/rules:@next/next/no-location-assign-relative-destination': {
+    status: 'not_implemented',
+  },
   'node/nelsonlaidev/node/rules:n/no-deprecated-api': {
     status: 'not_implemented',
   },
@@ -159,6 +162,9 @@ export const ruleMigrationDecisions = {
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/comment-content': {
     status: 'not_implemented',
   },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/consistent-arrow-return-style': {
+    status: 'not_implemented',
+  },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/consistent-boolean-name': {
     status: 'not_implemented',
   },
@@ -207,6 +213,9 @@ export const ruleMigrationDecisions = {
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/isolated-functions': {
     status: 'not_implemented',
   },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/iteration-fallback-style': {
+    status: 'not_implemented',
+  },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/logical-assignment-operators': {
     status: 'not_implemented',
   },
@@ -235,6 +244,9 @@ export const ruleMigrationDecisions = {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-async-promise-finally': {
+    status: 'not_implemented',
+  },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-barrel-files': {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-blob-to-file': {
@@ -342,6 +354,12 @@ export const ruleMigrationDecisions = {
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-misrefactored-assignment': {
     status: 'not_implemented',
   },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-missing-local-resource': {
+    status: 'not_implemented',
+  },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-multiple-promise-resolver-calls': {
+    status: 'not_implemented',
+  },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-named-default': {
     status: 'not_implemented',
   },
@@ -372,6 +390,9 @@ export const ruleMigrationDecisions = {
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-selector-as-dom-name': {
     status: 'not_implemented',
   },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-shorthand-property-overrides': {
+    status: 'not_implemented',
+  },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-subtraction-comparison': {
     status: 'not_implemented',
   },
@@ -382,6 +403,9 @@ export const ruleMigrationDecisions = {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-top-level-side-effects': {
+    status: 'not_implemented',
+  },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-transition-all': {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-uncalled-method': {
@@ -411,6 +435,9 @@ export const ruleMigrationDecisions = {
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-unnecessary-splice': {
     status: 'not_implemented',
   },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-unnecessary-string-trim': {
+    status: 'not_implemented',
+  },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-unreadable-for-of-expression': {
     status: 'not_implemented',
   },
@@ -430,6 +457,9 @@ export const ruleMigrationDecisions = {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-unsafe-property-key': {
+    status: 'not_implemented',
+  },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-unsafe-sqlite-interpolation': {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-unsafe-string-replacement': {
@@ -466,6 +496,9 @@ export const ruleMigrationDecisions = {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-useless-override': {
+    status: 'not_implemented',
+  },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-useless-re-export': {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/no-useless-recursion': {
@@ -541,6 +574,9 @@ export const ruleMigrationDecisions = {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/prefer-error-is-error': {
+    status: 'not_implemented',
+  },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/prefer-explicit-viewport-units': {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/prefer-flat-math-min-max': {
@@ -681,6 +717,9 @@ export const ruleMigrationDecisions = {
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/prefer-temporal': {
     status: 'not_implemented',
   },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/prefer-then-catch': {
+    status: 'not_implemented',
+  },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/prefer-toggle-attribute': {
     status: 'not_implemented',
   },
@@ -717,10 +756,16 @@ export const ruleMigrationDecisions = {
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/require-css-escape': {
     status: 'not_implemented',
   },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/require-frontmatter-fields': {
+    status: 'not_implemented',
+  },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/require-passive-events': {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/require-proxy-trap-boolean-return': {
+    status: 'not_implemented',
+  },
+  'unicorn/nelsonlaidev/unicorn/rules:unicorn/single-line-block-comment-style': {
     status: 'not_implemented',
   },
   'unicorn/nelsonlaidev/unicorn/rules:unicorn/string-content': {
