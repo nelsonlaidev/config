@@ -12,6 +12,9 @@ export const unicorn = (): FlatConfig => ({
 
     'unicorn/text-encoding-identifier-case': ['error', { withDash: true }],
 
+    // Allow TanStack Start route files such as `$photoId.tsx`
+    'unicorn/filename-case': ['error', { case: 'kebabCase', ignore: ['\\$'] }],
+
     // Too opinionated
     'unicorn/prevent-abbreviations': 'off',
     'unicorn/no-null': 'off',
