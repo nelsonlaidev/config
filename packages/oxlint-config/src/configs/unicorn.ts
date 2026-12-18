@@ -25,7 +25,13 @@ export const unicorn = (): OxlintOverride => ({
     'unicorn/escape-case': 'error',
     'unicorn/explicit-length-check': 'error',
     'unicorn/explicit-timer-delay': 'error',
-    'unicorn/filename-case': 'error',
+    'unicorn/filename-case': [
+      'error',
+      {
+        case: 'kebabCase',
+        ignore: ['\\$'],
+      },
+    ],
     'unicorn/import-style': 'error',
     'unicorn/max-nested-calls': 'off',
     'unicorn/new-for-builtins': 'error',
