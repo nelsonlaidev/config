@@ -1,5 +1,11 @@
 # @nelsonlaidev/oxlint-config
 
+## 1.3.2
+
+### Patch Changes
+
+- 01201f3: Ignore `$` in `unicorn/filename-case` so TanStack Start route files such as `$photoId.tsx` no longer trigger the rule.
+
 ## 1.3.1
 
 ### Patch Changes
