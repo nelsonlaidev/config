@@ -1,5 +1,11 @@
 # @nelsonlaidev/oxlint-config
 
+## 1.3.3
+
+### Patch Changes
+
+- d5ff134: Disable `better-tailwindcss/enforce-canonical-classes`, `better-tailwindcss/no-restricted-classes`, and all `sonarjs/aws-*` rules in both presets to improve linting performance and remove unused rules.
+
 ## 1.3.2
 
 ### Patch Changes
