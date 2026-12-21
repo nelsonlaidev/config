@@ -32,6 +32,26 @@ export const sonarjs = (): FlatConfig => ({
 
     // Replaced by React rules
     'sonarjs/jsx-no-leaked-render': 'off',
+
+    // AWS
+    'sonarjs/aws-apigateway-public-api': 'off',
+    'sonarjs/aws-ec2-rds-dms-public': 'off',
+    'sonarjs/aws-ec2-unencrypted-ebs-volume': 'off',
+    'sonarjs/aws-efs-unencrypted': 'off',
+    'sonarjs/aws-iam-all-privileges': 'off',
+    'sonarjs/aws-iam-all-resources-accessible': 'off',
+    'sonarjs/aws-iam-privilege-escalation': 'off',
+    'sonarjs/aws-iam-public-access': 'off',
+    'sonarjs/aws-opensearchservice-domain': 'off',
+    'sonarjs/aws-rds-unencrypted-databases': 'off',
+    'sonarjs/aws-restricted-ip-admin-access': 'off',
+    'sonarjs/aws-s3-bucket-granted-access': 'off',
+    'sonarjs/aws-s3-bucket-insecure-http': 'off',
+    'sonarjs/aws-s3-bucket-public-access': 'off',
+    'sonarjs/aws-s3-bucket-versioning': 'off',
+    'sonarjs/aws-sagemaker-unencrypted-notebook': 'off',
+    'sonarjs/aws-sns-unencrypted-topics': 'off',
+    'sonarjs/aws-sqs-unencrypted-queue': 'off',
   },
 })
 
