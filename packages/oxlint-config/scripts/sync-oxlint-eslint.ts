@@ -15,7 +15,8 @@ import { createGeneratedHeader, formatCode, resolveFromRoot, ROOT_DIR } from './
 
 type FlatConfig = { name?: string; rules?: RulesConfig }
 type ConfigOutput = FlatConfig | FlatConfig[]
-type ConfigModule = Record<string, (...args: unknown[]) => ConfigOutput | Promise<ConfigOutput>>
+type ConfigExport = ((...args: unknown[]) => ConfigOutput | Promise<ConfigOutput>) | RulesConfig
+type ConfigModule = Record<string, ConfigExport>
 export type RuleValue = RuleConfig
 type RawRuleValue = { raw: string }
 export type Rule = [string, RuleValue | RawRuleValue]
@@ -208,6 +209,14 @@ const PRESETS: PresetEntry[] = [
     source: 'node',
     scope: 'node',
     groups: [{ group: 'nelsonlaidev/node/rules' }],
+  },
+  {
+    source: 'pandacss',
+    sourceExport: 'pandacssRules',
+    targetExport: 'pandacss',
+    mergeOptions: true,
+    groups: [{ group: 'nelsonlaidev/pandacss/rules' }],
+    jsPlugins: [{ name: '@pandacss', specifier: '@pandacss/eslint-plugin/oxlint' }],
   },
   {
     source: 'paraglide',
@@ -592,11 +601,17 @@ async function getSourceRules(
   const moduleUrl = pathToFileURL(resolveFromRoot(`packages/eslint-config/src/configs/${source}`)).href
   const configModule = (await import(moduleUrl)) as ConfigModule
 
-  if (!configModule[sourceExport]) {
-    throw new Error(`Config module for "${source}" does not export a function named "${sourceExport}".`)
+  const exported = configModule[sourceExport]
+
+  if (!exported) {
+    throw new Error(`Config module for "${source}" does not export "${sourceExport}".`)
   }
 
-  const config = await configModule[sourceExport](...(sourceArgs ?? []))
+  if (typeof exported !== 'function') {
+    return Object.entries(exported)
+  }
+
+  const config = await exported(...(sourceArgs ?? []))
   const configs = Array.isArray(config) ? config : [config]
   const entry = configs.find((cfg) => cfg.name === group)
 

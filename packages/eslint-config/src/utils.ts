@@ -1,6 +1,7 @@
 import type ReactPlugin from '@eslint-react/eslint-plugin'
 import type ParaglidePlugin from '@inlang/paraglide-js/eslint'
 import type NextPlugin from '@next/eslint-plugin-next'
+import type PandaPlugin from '@pandacss/eslint-plugin'
 import type * as StylexPlugin from '@stylexjs/eslint-plugin'
 import type VitestPlugin from '@vitest/eslint-plugin'
 import type * as PrettierConfig from 'eslint-config-prettier'
@@ -15,6 +16,7 @@ type OptionalDependencies = {
   '@eslint-react/eslint-plugin': typeof ReactPlugin
   '@inlang/paraglide-js/eslint': typeof ParaglidePlugin
   '@next/eslint-plugin-next': typeof NextPlugin
+  '@pandacss/eslint-plugin': typeof PandaPlugin
   '@stylexjs/eslint-plugin': typeof StylexPlugin
   '@vitest/eslint-plugin': typeof VitestPlugin
   'eslint-config-prettier': typeof PrettierConfig
