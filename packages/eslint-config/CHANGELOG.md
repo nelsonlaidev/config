@@ -1,5 +1,11 @@
 # @nelsonlaidev/eslint-config
 
+## 6.2.0
+
+### Minor Changes
+
+- 8265ed3: Add optional `pandacss()` presets for ESLint and Oxlint using `@pandacss/eslint-plugin`.
+
 ## 6.1.3
 
 ### Patch Changes
