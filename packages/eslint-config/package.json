@@ -67,6 +67,7 @@
     "@inlang/paraglide-js": "^3.2.2",
     "@nelsonlaidev/typescript-config": "workspace:*",
     "@next/eslint-plugin-next": "^16.3.4",
+    "@pandacss/eslint-plugin": "^2.8.0",
     "@stylexjs/eslint-plugin": "^0.19.1",
     "@types/node": "catalog:dev",
     "@vitest/eslint-plugin": "^1.6.27",
@@ -83,6 +84,7 @@
     "@eslint-react/eslint-plugin": "^5.18.10",
     "@inlang/paraglide-js": "^2.28.0 || ^3.0.0",
     "@next/eslint-plugin-next": "^16.3.4",
+    "@pandacss/eslint-plugin": "^2.8.0",
     "@stylexjs/eslint-plugin": "^0.19.1",
     "@vitest/eslint-plugin": "^1.6.27",
     "eslint": "^9.0.0 || ^10.0.0",
@@ -99,6 +101,9 @@
       "optional": true
     },
     "@next/eslint-plugin-next": {
+      "optional": true
+    },
+    "@pandacss/eslint-plugin": {
       "optional": true
     },
     "@stylexjs/eslint-plugin": {

@@ -6,7 +6,18 @@
 //
 // The glob patterns and options defined here are examples and should not be
 // considered as recommended patterns for production use.
-import { defineConfig, GLOB_SRC_EXT, nextjs, paraglide, playwright, react, stylex, tailwindcss, vitest } from './src'
+import {
+  defineConfig,
+  GLOB_SRC_EXT,
+  nextjs,
+  pandacss,
+  paraglide,
+  playwright,
+  react,
+  stylex,
+  tailwindcss,
+  vitest,
+} from './src'
 
 export default defineConfig({
   settings: {
@@ -23,6 +34,7 @@ export default defineConfig({
     }),
     react(),
     nextjs(),
+    pandacss(),
     paraglide(),
     stylex(),
     tailwindcss(),

@@ -36,6 +36,7 @@ Optional presets are explicit Oxlint overrides. Add only the presets your projec
 import {
   defineConfig,
   nextjs,
+  pandacss,
   paraglide,
   playwright,
   react,
@@ -53,6 +54,7 @@ export default defineConfig({
   overrides: [
     react(),
     nextjs(),
+    pandacss(),
     paraglide(),
     stylex(),
     tailwindcss(),
@@ -120,6 +122,7 @@ This config includes opinionated rules from the following plugins:
 
 - `react`
 - `nextjs`
+- `pandacss`
 - `paraglide`
 - `stylex`
 - `vitest`
@@ -144,6 +147,7 @@ This config includes opinionated rules from the following plugins:
 | `nelsonlaidev/nelsonlaidev/nelsonlaidev/rules`    |      5 |       0 |          0 |            0 |   100.0% |
 | `nextjs/nelsonlaidev/nextjs/rules`                |     21 |       1 |          1 |            0 |    95.5% |
 | `node/nelsonlaidev/node/rules`                    |      2 |       4 |          4 |            0 |    50.0% |
+| `pandacss/nelsonlaidev/pandacss/rules`            |     14 |       0 |          0 |            0 |   100.0% |
 | `paraglide/nelsonlaidev/paraglide/rules`          |      1 |       0 |          0 |            0 |   100.0% |
 | `playwright/nelsonlaidev/playwright/rules`        |     37 |       0 |          0 |            0 |   100.0% |
 | `promise/nelsonlaidev/promise/rules`              |     16 |       1 |          1 |            0 |   100.0% |

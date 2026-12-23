@@ -4,7 +4,7 @@ import type { OxlintConfig } from 'oxlint'
 import { MatcherType, SelectorKind } from 'eslint-plugin-better-tailwindcss/types'
 import { describe, expect, it } from 'vitest'
 
-import { defineConfig, nextjs, playwright, react, stylex, tailwindcss, vitest } from '../src'
+import { defineConfig, nextjs, pandacss, playwright, react, stylex, tailwindcss, vitest } from '../src'
 
 const getPlugins = (config: OxlintConfig) =>
   (config.overrides ?? []).flatMap((override) => [
@@ -87,6 +87,7 @@ describe('defineConfig', () => {
       const optionalPlugins = [
         '@eslint-react/eslint-plugin',
         '@inlang/paraglide-js/eslint',
+        '@pandacss/eslint-plugin/oxlint',
         '@stylexjs/eslint-plugin',
         'nextjs',
         'vitest',
@@ -111,6 +112,25 @@ describe('defineConfig', () => {
       const config = defineConfig({ overrides: [nextjs()] })
 
       expect(getPlugins(config)).toEqual(expect.arrayContaining(['nextjs']))
+    })
+
+    it('should include pandacss with override fields when pandacss() is added to overrides', () => {
+      const override = pandacss({
+        files: ['src/**/*.{ts,tsx}'],
+        rules: {
+          '@pandacss/no-margin-properties': 'off',
+        },
+      })
+      const config = defineConfig({ overrides: [override] })
+
+      expect(getPlugins(config)).toEqual(expect.arrayContaining(['@pandacss/eslint-plugin/oxlint']))
+      expect(override.files).toEqual(['src/**/*.{ts,tsx}'])
+      expect(override.rules).toEqual(
+        expect.objectContaining({
+          '@pandacss/no-margin-properties': 'off',
+          '@pandacss/no-invalid-token-paths': 'error',
+        }),
+      )
     })
 
     it('should include stylex when stylex() is added to overrides', () => {
